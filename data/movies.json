@@ -13183,5 +13183,131 @@
     "rating": "",
     "approved_date": "30 พ.ย. 2569",
     "applicant": "บริษัท เฟียร์โฟล์คส เอนเตอร์เทนเม้นท์ จำกัด"
+  },
+  {
+    "title": "DR.STRANGELOVE OR:HOW TO LEARNED TO STOP WORRYING AND THE BOMB",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 577/69",
+    "remark": "หนังแผ่น",
+    "rating": "13+",
+    "approved_date": "01 ธ.ค. 2569",
+    "applicant": "บริษัท มูฟวี่ส์ แม็ทเทอร์ จำกัด"
+  },
+  {
+    "title": "Asako I & II",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 576/69",
+    "remark": "หนังแผ่น",
+    "rating": "13+",
+    "approved_date": "01 ธ.ค. 2569",
+    "applicant": "บริษัท มูฟวี่ส์ แม็ทเทอร์ จำกัด"
+  },
+  {
+    "title": "Inside Out: The People’s Art Project",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 575/69",
+    "remark": "หนังแผ่น",
+    "rating": "ทั่วไป",
+    "approved_date": "01 ธ.ค. 2569",
+    "applicant": "บริษัท มูฟวี่ส์ แม็ทเทอร์ จำกัด"
+  },
+  {
+    "title": "Paper & Glue",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 574/69",
+    "remark": "หนังแผ่น",
+    "rating": "ทั่วไป",
+    "approved_date": "01 ธ.ค. 2569",
+    "applicant": "บริษัท มูฟวี่ส์ แม็ทเทอร์ จำกัด"
+  },
+  {
+    "title": "Chroniques de Clichy Montfermeil",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 573/69",
+    "remark": "หนังแผ่น",
+    "rating": "ทั่วไป",
+    "approved_date": "01 ธ.ค. 2569",
+    "applicant": "บริษัท มูฟวี่ส์ แม็ทเทอร์ จำกัด"
+  },
+  {
+    "title": "สวิงสวรรค์ ชนชั้นใต้ตีน / FILIPIÑANA",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 572/69",
+    "remark": "หนังโรง",
+    "rating": "13+",
+    "approved_date": "30 พ.ย. 2569",
+    "applicant": "บริษัท เฟียร์โฟล์คส เอนเตอร์เทนเม้นท์ จำกัด"
+  },
+  {
+    "title": "เปิดซิง ให้โลกจำ / THE DEBUT",
+    "type": "สื่อโฆษณาภาพยนตร์",
+    "license_no": "สภย. 439/69",
+    "remark": "ภาพยนตร์ตัวอย่าง (DVD), ใบปิดประกาศ",
+    "rating": "",
+    "approved_date": "01 ธ.ค. 2569",
+    "applicant": "บริษัท เฟียร์โฟล์คส เอนเตอร์เทนเม้นท์ จำกัด"
+  },
+  {
+    "title": "ศึกมหัศจรรย์ พิภพพงไพร / WILDWOOD",
+    "type": "สื่อโฆษณาภาพยนตร์",
+    "license_no": "สภย. 438/69",
+    "remark": "ภาพยนตร์ตัวอย่าง (DVD), ใบปิดประกาศ",
+    "rating": "",
+    "approved_date": "01 ธ.ค. 2569",
+    "applicant": "บริษัท เฮาส์ออฟเอ็ม จำกัด"
+  },
+  {
+    "title": "สุขสุดท้าย",
+    "type": "สื่อโฆษณาภาพยนตร์",
+    "license_no": "สภย. 437/69",
+    "remark": "ใบปิดประกาศ, ภาพยนตร์ตัวอย่าง (DVD)",
+    "rating": "",
+    "approved_date": "01 ธ.ค. 2569",
+    "applicant": "บริษัท เอ็ม ดิสทริบิวชั่น จำกัด"
+  },
+  {
+    "title": "ยายสปีด สองทุ่ม สิบห้า",
+    "type": "สื่อโฆษณาภาพยนตร์",
+    "license_no": "สภย. 436/69",
+    "remark": "ภาพยนตร์ตัวอย่าง (DVD), ใบปิดประกาศ",
+    "rating": "",
+    "approved_date": "01 ธ.ค. 2569",
+    "applicant": "บริษัท เอ็ม ดิสทริบิวชั่น จำกัด"
+  },
+  {
+    "title": "นรกเรียกพ่อ 2 (เวอร์ชั่น 2) / THE BEEKEEPER 2",
+    "type": "สื่อโฆษณาภาพยนตร์",
+    "license_no": "สภย. 435/69",
+    "remark": "ใบปิดประกาศ",
+    "rating": "",
+    "approved_date": "01 ธ.ค. 2569",
+    "applicant": "บริษัท สหมงคลฟิล์ม อินเตอร์เนชั่นแนล จำกัด"
+  },
+  {
+    "title": "LoveLive! 15th Anniversary Love Live! Fest",
+    "type": "สื่อโฆษณาภาพยนตร์",
+    "license_no": "สภย. 434/69",
+    "remark": "ใบปิดประกาศ",
+    "rating": "",
+    "approved_date": "30 พ.ย. 2569",
+    "applicant": "บริษัท ดรีม เอกซ์เพรส จำกัด"
+  },
+  {
+    "title": "โคโยตี้ ฟ้อง แอคมี่ คดีร้อนต้องแฉ / COYOTE VS. ACME",
+    "type": "สื่อโฆษณาภาพยนตร์",
+    "license_no": "สภย. 433/69",
+    "remark": "ภาพยนตร์ตัวอย่าง (DVD), ใบปิดประกาศ",
+    "rating": "",
+    "approved_date": "30 พ.ย. 2569",
+    "applicant": "บริษัท เฮาส์ออฟเอ็ม จำกัด"
+  },
+  {
+    "title": "เฮอร์ชี่ย์ ผู้ชายหัวใจช็อคโกแลต / HERSHEY",
+    "type": "สื่อโฆษณาภาพยนตร์",
+    "license_no": "สภย. 432/69",
+    "remark": "ภาพยนตร์ตัวอย่าง (DVD), ใบปิดประกาศ",
+    "rating": "",
+    "approved_date": "30 พ.ย. 2569",
+    "applicant": "บริษัท เฮาส์ออฟเอ็ม จำกัด"
   }
 ]
