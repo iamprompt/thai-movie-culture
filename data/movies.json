@@ -13786,5 +13786,59 @@
     "rating": "",
     "approved_date": "23 ธ.ค. 2569",
     "applicant": "บริษัท มูฟวี่ ก็อปปี้ไรท์ (ไทยแลนด์) จำกัด"
+  },
+  {
+    "title": "เฮอร์ชี่ย์ ผู้ชายหัวใจช็อคโกแลต / HERSHEY",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 610/69",
+    "remark": "หนังโรง",
+    "rating": "ทั่วไป",
+    "approved_date": "25 ธ.ค. 2569",
+    "applicant": "บริษัท เฮาส์ออฟเอ็ม จำกัด"
+  },
+  {
+    "title": "ศึกมหัศจรรย์ พิภพพงไพร / WILDWOOD",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 609/69",
+    "remark": "หนังโรง",
+    "rating": "13+",
+    "approved_date": "25 ธ.ค. 2569",
+    "applicant": "บริษัท เฮาส์ออฟเอ็ม จำกัด"
+  },
+  {
+    "title": "โคโยตี้ ฟ้อง แอคมี่ คดีร้อนต้องแฉ / COYOTE VS. ACME",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 608/69",
+    "remark": "หนังโรง",
+    "rating": "ทั่วไป",
+    "approved_date": "25 ธ.ค. 2569",
+    "applicant": "บริษัท เฮาส์ออฟเอ็ม จำกัด"
+  },
+  {
+    "title": "สมิงที่เสิงสาง / DAWN OF SOENGSANG",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 607/69",
+    "remark": "หนังโรง",
+    "rating": "15+",
+    "approved_date": "24 ธ.ค. 2569",
+    "applicant": "บริษัท เธอทีน สตูดิโอ จำกัด"
+  },
+  {
+    "title": "DVD BOXSET YOU MANIAC เดี๋ยวจะรักซะให้บ้า",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 606/69",
+    "remark": "หนังแผ่น",
+    "rating": "15+",
+    "approved_date": "24 ธ.ค. 2569",
+    "applicant": "บริษัท จีเอ็มเอ็ม ทีวี จำกัด"
+  },
+  {
+    "title": "DVD BOXSET LYKN REFLEXION CONCERT",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 605/69",
+    "remark": "หนังแผ่น",
+    "rating": "ทั่วไป",
+    "approved_date": "24 ธ.ค. 2569",
+    "applicant": "บริษัท จีเอ็มเอ็ม ทีวี จำกัด"
   }
 ]
