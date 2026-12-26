@@ -13840,5 +13840,59 @@
     "rating": "ทั่วไป",
     "approved_date": "24 ธ.ค. 2569",
     "applicant": "บริษัท จีเอ็มเอ็ม ทีวี จำกัด"
+  },
+  {
+    "title": "The Discreet Charm of the Bourgeoisie",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 616/69",
+    "remark": "หนังโรง",
+    "rating": "15+",
+    "approved_date": "25 ธ.ค. 2569",
+    "applicant": "บริษัท มูฟวี่ส์ แม็ทเทอร์ จำกัด"
+  },
+  {
+    "title": "The Phantom of Liberty",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 615/69",
+    "remark": "หนังแผ่น",
+    "rating": "15+",
+    "approved_date": "25 ธ.ค. 2569",
+    "applicant": "บริษัท มูฟวี่ส์ แม็ทเทอร์ จำกัด"
+  },
+  {
+    "title": "That Obscure Object of Desire",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 614/69",
+    "remark": "หนังแผ่น",
+    "rating": "15+",
+    "approved_date": "25 ธ.ค. 2569",
+    "applicant": "บริษัท มูฟวี่ส์ แม็ทเทอร์ จำกัด"
+  },
+  {
+    "title": "Young Plato",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 613/69",
+    "remark": "หนังแผ่น",
+    "rating": "ทั่วไป",
+    "approved_date": "25 ธ.ค. 2569",
+    "applicant": "บริษัท มูฟวี่ส์ แม็ทเทอร์ จำกัด"
+  },
+  {
+    "title": "Out 1: Spectre",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 612/69",
+    "remark": "หนังแผ่น",
+    "rating": "13+",
+    "approved_date": "25 ธ.ค. 2569",
+    "applicant": "บริษัท มูฟวี่ส์ แม็ทเทอร์ จำกัด"
+  },
+  {
+    "title": "La Gradiva",
+    "type": "ภาพยนตร์",
+    "license_no": "ภย. 611/69",
+    "remark": "หนังโรง",
+    "rating": "15+",
+    "approved_date": "25 ธ.ค. 2569",
+    "applicant": "บริษัท มูฟวี่ส์ แม็ทเทอร์ จำกัด"
   }
 ]
